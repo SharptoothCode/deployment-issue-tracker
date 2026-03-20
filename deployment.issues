@@ -1,0 +1,34 @@
+# Deployment Issues
+
+id | timestamp | fixed | checked | bookmark | description | notes
+--- | --- | --- | --- | --- | --- | ---
+001 | 2026-01-20 09:05 | no | no | yes | Touch panel in conference room does not wake display | Happens intermittently after standby
+002 | 2026-01-20 09:12 | yes | no | yes | HDMI input on codec mapped incorrectly | Code updated but not verified onsite
+003 | 2026-01-20 09:18 | yes | yes | no | DSP audio muted on power up | Verified after reboot
+004 | 2026-01-20 09:27 | no | no | no | Camera preset 3 not recalling correctly | Possibly bad preset index?
+005 | 2026-01-20 09:35 | yes | no | no | Lighting zone labels incorrect on UI | Needs client confirmation
+006 | 2026-01-20 09:42 | yes | yes | no | Occupancy sensor reporting inverted state | Confirmed with live sensor test
+007 | 2026-01-20 09:55 | no | yes | yes | NVX stream drops when switching sources quickly | Reproducible under fast switching
+008 | 2026-01-20 10:03 | yes | no | no | Volume slider range too limited | Code adjusted but not tested in room
+009 | 2026-01-20 10:15 | yes | yes | no | Mute feedback LED not updating | Verified on panel
+010 | 2026-01-20 10:22 | no | no | no | Shades do not stop at preset height | Needs calibration
+011 | 2026-01-20 10:31 | yes | yes | no | Codec reboot required after config load | Confirmed stable after reboot
+012 | 2026-01-20 10:44 | no | yes | no | Display power on delay too short for projector | Causing missed power on
+013 | 2026-01-20 10:52 | yes | no | no | Source names inconsistent across pages | Needs UI review
+014 | 2026-01-20 11:05 | yes | yes | no | Wrong room name shown on splash screen | Verified after reload
+015 | 2026-01-20 11:18 | no | yes | no | Mic 2 gain lower than expected | DSP tuning required
+016 | 2026-01-20 11:27 | yes | no | no | Camera privacy shutter status inverted | Needs real world verification
+017 | 2026-01-20 11:40 | yes | yes | no | Touch panel page transition lag | Confirmed resolved
+018 | 2026-01-20 11:55 | no | no | no | Audio follows video toggle not functioning | Possibly logic path issue
+019 | 2026-01-20 12:08 | yes | yes | no | Laptop HDMI occasionally not detected | Needs cable test
+020 | 2026-01-20 12:21 | yes | yes | no | Volume preset recall incorrect | Verified after reload
+021 | 2026-01-20 12:35 | no | no | no | Room combine state not updating UI | Multi room logic suspect
+022 | 2026-01-20 12:48 | yes | no | no | Display input feedback delayed | Might need debounce
+023 | 2026-01-20 13:02 | yes | yes | no | Camera auto framing disabled by default | Confirmed correct behavior
+024 | 2026-01-20 13:15 | no | yes | no | NVX decoder in overflow room not responding | Needs power cycle
+025 | 2026-01-20 13:28 | yes | no | no | Default audio source incorrect on startup | Needs onsite check
+026 | 2026-01-20 13:41 | yes | yes | no | Touch panel brightness too low | Verified adjustment
+027 | 2026-01-20 13:55 | no | no | no | DSP preset recall slow | Investigate network latency
+028 | 2026-01-20 14:08 | yes | yes | no | Projector cool down logic incorrect | Needs thermal confirmation
+029 | 2026-01-20 14:22 | yes | yes | no | Camera control joystick inverted | Verified with user
+030 | 2026-01-20 14:35 | no | yes | no | Client requested quick access page for presenters | Design task for later
